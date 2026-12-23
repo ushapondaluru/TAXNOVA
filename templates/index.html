@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAXNOVA - Smart Tax Calculator</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f7fb;color:#17233b}
+nav{background:#0b2a5b;color:#fff;padding:16px 8%;display:flex;justify-content:space-between;align-items:center}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(135deg,#0b2a5b,#1473e6);color:#fff}
+.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:35px 8%}
+.card,.box{background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.card{width:240px}
+.box{max-width:800px;margin:25px auto}
+input{width:100%;padding:12px;margin:8px 0 16px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+button{background:#1473e6;color:#fff;border:0;padding:12px 24px;border-radius:8px;cursor:pointer}
+#chatBox{min-height:120px;border:1px solid #ddd;border-radius:10px;padding:12px;margin:12px 0;white-space:pre-wrap;background:#f9fbff}
+#result{margin-top:18px;line-height:1.8}
+</style>
+</head>
+<body>
+<nav><h2>TAXNOVA</h2><div><a href="#calculator">Calculator</a><a href="#assistant">AI Assistant</a></div></nav>
+<section class="hero"><h1>Smart Tax Calculation Made Simple</h1><p>Calculate your income tax quickly using the new tax regime.</p></section>
+<section class="cards">
+<div class="card" onclick="location.href='#calculator'"><h3>🧮 Smart Tax Calculator</h3><p>Calculate your income tax in seconds.</p></div>
+<div class="card" onclick="location.href='#assistant'"><h3>🤖 AI Assistant</h3><p>Ask in simple words and get result.</p></div>
+<div class="card" onclick="location.href='#tips'"><h3>💡 Tax Saving Tips</h3><p>Simple ways to reduce your tax legally.</p></div>
+</section>
+<section class="box" id="calculator">
+<h2>Income Tax Calculator</h2>
+<label>Annual Salary</label><input id="salary" type="number" placeholder="Example: 900000">
+<label>Other Income</label><input id="otherIncome" type="number" placeholder="Example: 50000">
+<label>Deductions</label><input id="deductions" type="number" placeholder="Example: 75000">
+<button onclick="calculateIncome()">Calculate Tax</button>
+<div id="result"></div>
+</section>
+<section class="box" id="assistant">
+<h2>AI Tax Assistant</h2>
+<p>Meeru income cheppandi. Example: My income is 9 lakh</p>
+<div id="chatBox"></div>
+<input id="chatInput" placeholder="My income is 9 lakh">
+<button onclick="askAssistant()">Ask</button>
+</section>
+<section class="box" id="tips">
+<h2>Tax Saving Tips</h2>
+<p>1. Income 12 lakh lopu unte rebate valla tax 0.</p>
+<p>2. Salary ki 75,000 standard deduction vastundi.</p>
+<p>3. NPS lo invest cheste extra 50,000 deduction.</p>
+<p>4. Health insurance ki 80D deduction undi.</p>
+</section>
+<script src="/static/script.js"></script>
+</body>
+</html>
